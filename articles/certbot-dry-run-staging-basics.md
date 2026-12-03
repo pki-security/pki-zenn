@@ -3,7 +3,7 @@ title: "Certbotのdry-runで何が分かる？ ステージングで更新を練
 emoji: "🌐"
 type: tech
 topics: [acme, tls, dns, security]
-published: true
+published: false
 ---
 
 自動更新を設定したあと、期限が近づくまで待たないと試せないのでしょうか。Certbotには更新の練習に使う `--dry-run` があります。ただし、**何も動かさずに設定だけ読む機能ではありません。** 試す前に、接続先と実行される処理を整理します。
